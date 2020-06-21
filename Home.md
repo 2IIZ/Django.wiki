@@ -8,7 +8,7 @@ Install this :
 `py -m pip install virtualenvwrapper-win`
 
 Openning a venv :
-`mkvirtualenv venv-S0ci4l_G4th3r`
+`mkvirtualenv venv-myvenv`
 
 in the venv, Install Django :
 `py -m pip install Django`
