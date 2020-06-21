@@ -7,8 +7,11 @@ Welcome to the Django wiki!
 Install this :
 `py -m pip install virtualenvwrapper-win`
 
-Openning a venv :
+Creating a venv :
 `mkvirtualenv venv-myvenv`
+
+to activate virtualenv on Windows, activate script is in the Scripts folder :
+`\path\to\env\Scripts\activate`
 
 in the venv, Install Django :
 `py -m pip install Django`
