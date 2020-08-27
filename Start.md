@@ -5,8 +5,10 @@ Welcome to the Django wiki!
 
 Editor : `PyCharm Pro`
 
-Install this :
-`py -m pip install virtualenvwrapper-win`
+Verifying django version :
+`print(django.get_version())`
+
+
 
 Creating a venv :
 `mkvirtualenv venv-myvenv`
