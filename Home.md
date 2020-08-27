@@ -3,6 +3,7 @@ Welcome to the Django wiki!
 -Install [Python](https://www.python.org/)
 -Install [pip](https://pip.pypa.io/en/latest/installing/#installing-with-get-pip-py)
 
+Editor : `PyCharm Pro`
 
 Install this :
 `py -m pip install virtualenvwrapper-win`
