@@ -1,9 +1,9 @@
-To create db :
+**To create db** :
 `python manage.py migrate`
 
 > The migrate command takes all the migrations that haven’t been applied (Django tracks which ones are applied using a special table in your database called django_migrations) and runs them against your database - essentially, synchronizing the changes you made to your models with the schema in the database.
 
-Update DB:
+**Update DB**:
 `python manage.py makemigration`
 
 > By running makemigrations, you’re telling Django that you’ve made some changes to your models (in this case, you’ve made new ones) and that you’d like the changes to be stored as a migration.
