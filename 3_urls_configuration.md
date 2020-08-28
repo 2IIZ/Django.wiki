@@ -25,4 +25,4 @@
 
 ### in yourapp/views.py
     def home(request):
-        return render(request, 'targets/home.html')
+        return render(request, 'yourapp/home.html')
