@@ -14,16 +14,6 @@ Creating a venv :
 to activate virtualenv on Windows, activate script is in the Scripts folder :
 `\path\to\env\Scripts\activate`
 
-Creating a venv on ubuntu :
-`python3.8 -m venv venv-ubuntu`
-https://stackoverflow.com/questions/24123150/pyvenv-3-4-returned-non-zero-exit-status-1
-
-to activate virtualenv on ubuntu, 
-download it :
-`apt-get install python-virtualenv`
-activate script is in the Scripts folder :
-`source virtualenvironment/project_1/bin/activate`
-
 in the venv, Install Django :
 `py -m pip install Django`
 
@@ -33,3 +23,15 @@ create project in the place you want :
 Start the server : 
 `python manage.py runserver`
 _Go inside the folder project to see manage.py_
+
+# Ubuntu 
+
+Creating a venv on ubuntu :
+`python3.8 -m venv venv-ubuntu`
+https://stackoverflow.com/questions/24123150/pyvenv-3-4-returned-non-zero-exit-status-1
+
+to activate virtualenv on ubuntu, 
+download it :
+`apt-get install python-virtualenv`
+activate script is in the Scripts folder :
+`source virtualenvironment/project_1/bin/activate`
