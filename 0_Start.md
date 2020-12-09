@@ -8,13 +8,15 @@ Editor : `PyCharm Pro`
 Verifying django version :
 `print(django.get_version())`
 
-
-
 Creating a venv :
 `mkvirtualenv venv-myvenv`
 
 to activate virtualenv on Windows, activate script is in the Scripts folder :
 `\path\to\env\Scripts\activate`
+
+Creating a venv on ubuntu :
+`python3.8 -m venv venv-ubuntu`
+https://stackoverflow.com/questions/24123150/pyvenv-3-4-returned-non-zero-exit-status-1
 
 to activate virtualenv on ubuntu, 
 download it :
