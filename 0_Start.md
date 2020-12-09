@@ -16,6 +16,12 @@ Creating a venv :
 to activate virtualenv on Windows, activate script is in the Scripts folder :
 `\path\to\env\Scripts\activate`
 
+to activate virtualenv on ubuntu, 
+download it :
+`apt-get install python-virtualenv`
+activate script is in the Scripts folder :
+`source virtualenvironment/project_1/bin/activate`
+
 in the venv, Install Django :
 `py -m pip install Django`
 
