@@ -2,6 +2,7 @@ You actually don't need django-celery because celery support natively django.
 
 `pip install celery `
 
+***
 
 Execute this to launch the tasks
 
