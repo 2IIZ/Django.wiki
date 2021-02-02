@@ -22,6 +22,8 @@ create project in the place you want :
 
 Start the server : 
 `python manage.py runserver`
+`python manage.py runserver 192.168.0.222:8000` -> Server available for local network. IP is from your PC
+
 _Go inside the folder project to see manage.py_
 
 # Ubuntu 
