@@ -12,3 +12,9 @@ Execute this to see the logs
 
 `celery -A your_project worker -l info`
 
+
+***
+
+To have celery executed in background so you can close the console
+
+`celery multi start worker1 -A django-project`
